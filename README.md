@@ -47,7 +47,7 @@
 
 | Platform | Handle | Max Rating |
 |---|---|---|
-| LeetCode | [Sunny_Singh_108](https://leetcode.com/u/Sunny_Singh_108/) | ~1693 |
+| LeetCode | [Sunny_Singh_108](https://leetcode.com/u/Sunny_Singh_108/) | ~1700 |
 | CodeChef | [class_zone_08](https://www.codechef.com/users/class_zone_08) | ~1600 |
 | Codeforces | [Adrox](https://codeforces.com/profile/Adrox) | ~1461 |
 
